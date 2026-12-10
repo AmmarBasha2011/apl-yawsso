@@ -3,7 +3,7 @@
  "package": "yawsso",
  "version": "1.0.0",
  "title": "مكتبة yawsso للغة APL",
- "description": "مكتبة yawsso للغة APL. كلمات عربية للغة APL تلف حزمة yawsso.",
+ "description": "مزامنة جلسات AWS SSO مع بيانات الدخول بأسماء عربية: الحساب والملفّات.",
  "entry": "yawsso_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
