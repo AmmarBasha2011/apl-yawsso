@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة yawsso للغة APL
 
 مكتبة yawsso للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yawsso`.
